@@ -1,0 +1,62 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    text-align: center;
+}
+
+/* Título com transição de cor mais suave usando keyframes */
+h1 {
+    font-size: 3rem;
+    color: #333;
+    transition: color 0.5s ease;
+    margin-bottom: 40px;
+}
+
+h1:hover {
+    animation: colorPulse 1.5s infinite alternate;
+}
+
+/* Keyframes para animação contínua de cor */
+@keyframes colorPulse {
+    0% { color: #ff5733; }
+    50% { color: #33c1ff; }
+    100% { color: #ff33a8; }
+}
+
+/* Botão com animação contínua no hover */
+button {
+    padding: 15px 30px;
+    font-size: 18px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.3s ease, background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Efeito animado contínuo ao passar o mouse */
+button:hover {
+    animation: buttonBounce 0.6s infinite alternate;
+    background-color: #0056b3;
+}
+
+/* Keyframes para efeito de “pulo/giro” */
+@keyframes buttonBounce {
+    0% { transform: scale(1) rotate(0deg); }
+    50% { transform: scale(1.2) rotate(5deg); }
+    100% { transform: scale(1.1) rotate(-3deg); }
+}
